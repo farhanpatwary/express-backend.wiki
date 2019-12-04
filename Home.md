@@ -21,3 +21,17 @@
 └── README.md
 ```
 3. You now are set up and can start adding features.
+
+## Environment variables
+By default you will need these variables in the .env file:
+```
+PORT=
+DB_URL=
+DB_URL_TEST=
+SECRET=
+```
+Where:
+* PORT is the HTTP port to be used by the server
+* DB_URL is the MongoDB connection string
+* DB_URL_TEST is the MongoDB connection string for your test database
+* SECRET is the secret used when generating JSON Web tokens for authentication
