@@ -1,5 +1,5 @@
 # Welcome to the express-backend wiki!
-## To use this:
+## To use this repository:
 1. Run `npm install` to install all dependencies 
 2. Create the .env file in the project directory so that the file structure is something like this:
 ```
