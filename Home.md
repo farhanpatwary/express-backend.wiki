@@ -1,7 +1,7 @@
 # Welcome to the express-backend wiki!
-To use this:
+## To use this:
 1. Run `npm install` to install all dependencies 
-2. Create the .env file in the project directory so that the file structure is as such:
+2. Create the .env file in the project directory so that the file structure is something like this:
 ```
 .
 ├── config
@@ -20,3 +20,4 @@ To use this:
 ├── package-lock.json
 └── README.md
 ```
+3. You now are set up and can start adding features.
