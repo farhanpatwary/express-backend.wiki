@@ -4,19 +4,19 @@ To use this:
 2. Create the .env file in the project directory so that the file structure is as such:
 ```
 .
-├── app.js
 ├── config
 ├── db
-├── .env
 ├── .git
-├── .gitignore
-├── index.js
 ├── middleware
 ├── models
 ├── node_modules
+├── routes
+├── tests
+├── app.js
+├── .env
+├── .gitignore
+├── index.js
 ├── package.json
 ├── package-lock.json
-├── README.md
-├── routes
-└── tests
+└── README.md
 ```
