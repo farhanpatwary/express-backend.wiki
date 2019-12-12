@@ -1,4 +1,7 @@
 # Welcome to the express-backend wiki!
+You can use this repo to quickly get an Express.js application up and running.  
+The app has a database connection, which uses a MongoDB connection string to connect to your MongoDB database, all you have to do is enter your MongoDB connection string in the .env file as shown below.  
+This app uses JSON web tokens for authentication.  
 ## To use this repository:
 1. Run `npm install` to install all dependencies 
 2. Create the .env file in the project directory so that the file structure is something like this:
